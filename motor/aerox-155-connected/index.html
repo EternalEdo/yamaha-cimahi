@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aerox 155 Connected | Yamaha Cimahi</title>
+<link rel="icon" href="https://eternaledo.github.io/yamaha-cimahi/images/situs/logo-yamaha.png" type="image/png">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" as="style" href="https://eternaledo.github.io/yamaha-cimahi/build/assets/app-RuTn8CtH.css" /><link rel="preload" as="style" href="https://eternaledo.github.io/yamaha-cimahi/build/assets/app-CZUL1IjZ.css" /><link rel="modulepreload" as="script" href="https://eternaledo.github.io/yamaha-cimahi/build/assets/app-DQpaIbZI.js" /><link rel="stylesheet" href="https://eternaledo.github.io/yamaha-cimahi/build/assets/app-RuTn8CtH.css" /><link rel="stylesheet" href="https://eternaledo.github.io/yamaha-cimahi/build/assets/app-CZUL1IjZ.css" /><script type="module" src="https://eternaledo.github.io/yamaha-cimahi/build/assets/app-DQpaIbZI.js"></script></head>
+
+<body  data-statis  class="bg-white text-arang font-sans antialiased min-h-screen flex flex-col">
+    <a href="#isi" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-arang focus:px-4 focus:py-2 focus:text-white">Langsung ke isi</a>
+
+    
+    <header x-data="{ menu: false, cari: false, kecil: false }" @keydown.escape.window="menu = false; cari = false"
+        x-init="kecil = scrollY > 80" @scroll.window.passive="kecil = scrollY > (kecil ? 24 : 80)" :data-kecil="kecil"
+        class="kepala sticky top-0 z-30 border-b border-garis bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85">
+        <div class="kepala-baris wadah grid grid-cols-[1fr_auto] items-center gap-6 xl:grid-cols-[1fr_auto_1fr]">
+            
+            <a href="https://eternaledo.github.io/yamaha-cimahi/" class="flex items-center gap-2.5 justify-self-start" aria-label="Yamaha Cimahi, ke beranda">
+                <img src="https://eternaledo.github.io/yamaha-cimahi/images/situs/logo-yamaha.png" alt="" width="36" height="36" class="kepala-logo">
+                <span class="kepala-nama font-bold leading-none tracking-[-0.01em]">YAMAHA CIMAHI</span>
+            </a>
+
+            
+            <nav class="kepala-menu hidden xl:flex items-center" aria-label="Menu utama">
+                                                                            <a href="https://eternaledo.github.io/yamaha-cimahi/"                         class="relative py-2 transition-colors text-abu hover:text-arang
+                            after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-left after:bg-arang after:transition-transform after:duration-300 after:scale-x-0 hover:after:scale-x-100">
+                        Beranda
+                                            </a>
+                                                                                <div x-data="{ buka: false }" @click.outside="buka = false" @keydown.escape="buka = false" class="relative">
+                            <button type="button" @click="buka = ! buka" :aria-expanded="buka" aria-haspopup="true"
+                                class="flex items-center gap-1 py-2 transition-colors font-semibold text-arang">
+                                Produk
+                                <svg class="h-3.5 w-3.5 transition-transform" :class="buka && 'rotate-180'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+                            </button>
+                            <div x-cloak x-show="buka" x-transition.opacity class="absolute left-0 top-full mt-2 w-44 rounded-lg border border-garis bg-white p-2 text-sm shadow-[0_12px_32px_-12px_rgba(17,39,105,0.25)]">
+                                                                    <a href="https://eternaledo.github.io/yamaha-cimahi/motor/"  aria-current="page"  class="block rounded px-3 py-2 hover:bg-kertas">Motor</a>
+                                                                    <a href="https://eternaledo.github.io/yamaha-cimahi/sparepart/"  class="block rounded px-3 py-2 hover:bg-kertas">Sparepart</a>
+                                                            </div>
+                        </div>
+                                                                                    <a href="https://eternaledo.github.io/yamaha-cimahi/bandingkan/"                         class="relative py-2 transition-colors text-abu hover:text-arang
+                            after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-left after:bg-arang after:transition-transform after:duration-300 after:scale-x-0 hover:after:scale-x-100">
+                        Bandingkan
+                                                    <span data-jumlah-banding hidden class="angka ml-1 inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-zaitun px-1 text-[10px] font-semibold text-white"></span>
+                                            </a>
+                                                                            <a href="https://eternaledo.github.io/yamaha-cimahi/dealer/"                         class="relative py-2 transition-colors text-abu hover:text-arang
+                            after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-left after:bg-arang after:transition-transform after:duration-300 after:scale-x-0 hover:after:scale-x-100">
+                        Dealer
+                                            </a>
+                                                                            <a href="https://eternaledo.github.io/yamaha-cimahi/artikel/"                         class="relative py-2 transition-colors text-abu hover:text-arang
+                            after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-left after:bg-arang after:transition-transform after:duration-300 after:scale-x-0 hover:after:scale-x-100">
+                        Artikel
+                                            </a>
+                                                                            <a href="https://eternaledo.github.io/yamaha-cimahi/about-us/"                         class="relative py-2 transition-colors text-abu hover:text-arang
+                            after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-left after:bg-arang after:transition-transform after:duration-300 after:scale-x-0 hover:after:scale-x-100">
+                        About Us
+                                            </a>
+                            </nav>
+
+            
+            <div class="flex items-center justify-self-end gap-4 sm:gap-6">
+                <button type="button" @click="cari = ! cari; menu = false; $nextTick(() => cari && $refs.kolomCari.focus())" :aria-expanded="cari"
+                    aria-controls="panel-cari" aria-label="Cari motor" class="kepala-ikon grid place-items-center rounded text-arang hover:bg-kertas">
+                    <img src="https://eternaledo.github.io/yamaha-cimahi/images/ikon/search.svg" alt="" width="20" height="20" class="h-5 w-5">
+                </button>
+
+                
+                <div class="hidden">
+                                                        </div>
+
+                <button type="button" @click="menu = ! menu; cari = false" :aria-expanded="menu" aria-controls="menu-ponsel" aria-label="Buka menu"
+                    class="kepala-ikon grid place-items-center rounded hover:bg-kertas xl:hidden">
+                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+                        <path x-show="! menu" d="M4 7h16M4 12h16M4 17h16" />
+                        <path x-cloak x-show="menu" d="M6 6l12 12M18 6L6 18" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        
+        <div id="panel-cari" x-cloak x-show="cari" x-transition.opacity class="border-t border-garis bg-white">
+            <form action="https://eternaledo.github.io/yamaha-cimahi/katalog/" method="GET" class="wadah flex items-center gap-3 py-4" role="search">
+                <label for="cari-motor" class="sr-only">Cari nama motor</label>
+                <input x-ref="kolomCari" type="search" id="cari-motor" name="q" value="" placeholder="Cari motor, misalnya Aerox atau R15"
+                    class="isian mt-0 flex-1">
+                <button type="submit" class="tombol">Cari</button>
+            </form>
+        </div>
+
+        
+        <div id="menu-ponsel" x-cloak x-show="menu" x-transition.opacity class="border-t border-garis bg-white xl:hidden">
+            <nav class="wadah flex flex-col py-3" aria-label="Menu utama">
+                                                                            <a href="https://eternaledo.github.io/yamaha-cimahi/"                         class="flex items-center justify-between border-b border-garis py-3.5 text-abu">
+                        Beranda
+                                            </a>
+                                                                                                                                        <a href="https://eternaledo.github.io/yamaha-cimahi/motor/"  aria-current="page"                                 class="flex items-center justify-between border-b border-garis py-3.5 font-semibold">Motor</a>
+                                                                                <a href="https://eternaledo.github.io/yamaha-cimahi/sparepart/"                                 class="flex items-center justify-between border-b border-garis py-3.5 text-abu">Sparepart</a>
+                                                                                                            <a href="https://eternaledo.github.io/yamaha-cimahi/bandingkan/"                         class="flex items-center justify-between border-b border-garis py-3.5 text-abu">
+                        Bandingkan
+                                                    <span data-jumlah-banding hidden class="angka inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-zaitun px-1.5 text-xs text-white"></span>
+                                            </a>
+                                                                            <a href="https://eternaledo.github.io/yamaha-cimahi/dealer/"                         class="flex items-center justify-between border-b border-garis py-3.5 text-abu">
+                        Dealer
+                                            </a>
+                                                                            <a href="https://eternaledo.github.io/yamaha-cimahi/artikel/"                         class="flex items-center justify-between border-b border-garis py-3.5 text-abu">
+                        Artikel
+                                            </a>
+                                                                            <a href="https://eternaledo.github.io/yamaha-cimahi/about-us/"                         class="flex items-center justify-between border-b border-garis py-3.5 text-abu">
+                        About Us
+                                            </a>
+                                <div class="flex flex-wrap items-center gap-3 pt-5 pb-2">
+                                                                            </div>
+            </nav>
+        </div>
+    </header>
+
+    
+    <div id="pesan-statis" class="wadah mt-5" role="status" hidden>
+        <p class="flex items-center gap-3 rounded border px-4 py-3 text-sm"></p>
+    </div>
+
+    
+    <main id="isi" class="flex-1">
+        <div class="wadah pt-8">
+        
+        <nav class="flex items-center gap-2 text-xs text-redup" aria-label="Lokasi halaman">
+            <a href="https://eternaledo.github.io/yamaha-cimahi/katalog/" class="hover:text-arang">Katalog</a>
+            <span aria-hidden="true">/</span>
+            <a href="https://eternaledo.github.io/yamaha-cimahi/katalog/?kategori%5B0%5D=maxi" class="hover:text-arang">Maxi</a>
+            <span aria-hidden="true">/</span>
+            <span class="text-arang" aria-current="page">Aerox 155 Connected</span>
+        </nav>
+
+        <div class="mt-6 grid gap-10 lg:grid-cols-12 lg:gap-12">
+            
+            <div class="lg:col-span-7">
+                <div class="flex aspect-[5/3] items-center justify-center rounded-lg border border-garis bg-white p-6">
+                                            <img id="foto-utama" src="https://eternaledo.github.io/yamaha-cimahi/storage/motor/aerox-155-connected-utama.webp" data-awal="https://eternaledo.github.io/yamaha-cimahi/storage/motor/aerox-155-connected-utama.webp" alt="Aerox 155 Connected" class="h-full w-full object-contain">
+                                    </div>
+                            </div>
+
+            
+            <div class="flex flex-col gap-6 lg:col-span-5">
+                <p class="penanda">Maxi · Unggulan</p>
+                <div class="flex flex-col gap-[7px]">
+                    <p class="text-base text-abu">Yamaha</p>
+                    <h1 class="text-[40px] font-semibold leading-[1.05] tracking-[-0.02em] sm:text-[56px]">Aerox 155 Connected</h1>
+                </div>
+                                    <p class="text-base leading-[1.65] text-abu">Skutik sporty dengan mesin 155 VVA</p>
+                
+                <div class="flex flex-col gap-[5px]">
+                    <p class="text-xs text-redup">Mulai dari · OTR Cimahi</p>
+                    <p class="angka text-[28px] font-semibold">Rp25.250.000</p>
+                </div>
+
+                                    <table class="w-full text-left text-sm">
+                        <caption class="pb-2 text-left text-[13px] font-semibold">Varian</caption>
+                        <tbody>
+                                                            <tr class="border-t border-garis">
+                                    <th scope="row" class="py-2.5 font-normal text-abu">Standar</th>
+                                    <td class="angka py-2.5 text-right font-medium">Rp25.250.000</td>
+                                </tr>
+                                                            <tr class="border-t border-garis">
+                                    <th scope="row" class="py-2.5 font-normal text-abu">ABS</th>
+                                    <td class="angka py-2.5 text-right font-medium">Rp28.500.000</td>
+                                </tr>
+                                                    </tbody>
+                    </table>
+                
+                                    <div>
+                        <p class="text-[13px] font-semibold">Warna <span id="nama-warna" class="ml-1 font-normal text-redup">Hitam Doff</span></p>
+                        <div class="mt-3 flex flex-wrap gap-2" role="radiogroup" aria-label="Pilihan warna">
+                                                            <button type="button" role="radio" aria-checked="true" title="Hitam Doff" aria-label="Hitam Doff"
+                                    data-nama="Hitam Doff" data-hex="#1c1d21" data-gambar="https://eternaledo.github.io/yamaha-cimahi/storage/motor/aerox-155-connected-hitam-doff.webp"
+                                    class="warna grid h-9 w-9 place-items-center rounded-full border border-transparent transition-colors aria-checked:border-arang">
+                                    <span class="h-6 w-6 rounded-full ring-1 ring-inset ring-black/10" style="background: #1c1d21"></span>
+                                </button>
+                                                            <button type="button" role="radio" aria-checked="false" title="Putih" aria-label="Putih"
+                                    data-nama="Putih" data-hex="#f2f2ee" data-gambar="https://eternaledo.github.io/yamaha-cimahi/storage/motor/aerox-155-connected-putih.webp"
+                                    class="warna grid h-9 w-9 place-items-center rounded-full border border-transparent transition-colors aria-checked:border-arang">
+                                    <span class="h-6 w-6 rounded-full ring-1 ring-inset ring-black/10" style="background: #f2f2ee"></span>
+                                </button>
+                                                    </div>
+                    </div>
+                
+                                    <dl class="grid grid-cols-3 gap-4 border-y border-garis py-5">
+                                                    <div>
+                                <dt class="text-xs text-redup">Mesin</dt>
+                                <dd class="angka mt-1 text-lg font-semibold">155 cc</dd>
+                            </div>
+                                                    <div>
+                                <dt class="text-xs text-redup">Berat</dt>
+                                <dd class="angka mt-1 text-lg font-semibold">125 kg</dd>
+                            </div>
+                                                    <div>
+                                <dt class="text-xs text-redup">Tangki</dt>
+                                <dd class="angka mt-1 text-lg font-semibold">5,5 L</dd>
+                            </div>
+                                            </dl>
+                
+                <div class="flex flex-wrap items-center gap-3">
+                                            <a href="https://wa.me/6281200000000"  target="_blank" rel="noopener"  class="tombol">
+                            Tanya harga & stok
+                            <svg aria-hidden="true" focusable="false" class="h-[18px] w-[18px]" width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="message-circle" clip-path="url(#clip0_0_56)">
+<path id="Vector" d="M2.31373 13.1318C2.37807 12.8395 2.35352 12.5347 2.24323 12.2564C1.47574 10.664 1.29534 8.85175 1.73386 7.13931C2.17237 5.42686 3.20161 3.92432 4.64 2.89678C6.07838 1.86923 7.83346 1.38273 9.59559 1.52309C11.3577 1.66346 13.0137 2.42168 14.2712 3.66397C15.5288 4.90627 16.3072 6.5528 16.4691 8.31308C16.631 10.0733 16.1659 11.8342 15.156 13.2851C14.1461 14.7359 12.6562 15.7834 10.9493 16.2428C9.2423 16.7022 7.42792 16.5439 5.82626 15.796C5.56338 15.6962 5.27775 15.6722 5.00194 15.727L2.44199 16.4755C2.3185 16.5083 2.18869 16.509 2.06486 16.4775C1.94103 16.446 1.8273 16.3835 1.73444 16.2957C1.64158 16.2079 1.57267 16.0979 1.53425 15.9761C1.49584 15.8542 1.48918 15.7246 1.51492 15.5994L2.31373 13.1318Z" stroke="white" stroke-width="1.6" stroke-linecap="round"/>
+</g>
+<defs>
+<clipPath id="clip0_0_56">
+<rect width="18" height="18" fill="white"/>
+</clipPath>
+</defs>
+</svg>
+
+                        </a>
+                        <button type="button" data-bandingkan="aerox-155-connected" data-nama="Aerox 155 Connected" aria-pressed="false"
+            data-kelas-aktif="tombol" data-kelas-pasif="tombol-garis" data-teks-aktif="Hapus dari perbandingan" data-teks-pasif="Bandingkan" class="tombol-garis">
+            <span data-teks>Bandingkan</span>
+            <svg class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+                <g data-ikon-aktif hidden><path d="M5 12l4 4 10-10" /></g><g data-ikon-pasif><path d="M12 5v14M5 12h14" /></g>
+            </svg>
+        </button>
+                                        </div>
+                <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium">
+                                            <a href="https://eternaledo.github.io/yamaha-cimahi/bandingkan/" data-tautan-banding hidden class="geser-ikon flex items-center gap-2 hover:underline underline-offset-4">
+                            Buka perbandingan <svg aria-hidden="true" focusable="false" class="h-4 w-4" width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="arrow-up-right">
+<path id="Vector" d="M12.7494 12.7494V5.2506H5.2506M12.7494 5.2506L5.2506 12.7494" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+</g>
+</svg>
+
+                        </a>
+                                                        </div>
+            </div>
+        </div>
+
+        <div class="mt-20 grid gap-12 lg:grid-cols-12">
+            
+            <section class="gulir lg:col-span-8">
+                <p class="penanda">Data teknis</p>
+                <h2 class="judul-bagian mt-4">Spesifikasi</h2>
+                                    <table class="mt-8 w-full text-left text-sm">
+                        <caption class="border-b border-arang pb-2.5 text-left text-[13px] font-semibold">Dimensi</caption>
+                        <tbody>
+                                                            <tr class="border-b border-garis align-top">
+                                    <th scope="row" class="w-2/5 py-3 pr-4 font-normal text-abu">Panjang × lebar × tinggi</th>
+                                    <td class="angka py-3">1.980 × 700 × 1.150 mm</td>
+                                </tr>
+                                                            <tr class="border-b border-garis align-top">
+                                    <th scope="row" class="w-2/5 py-3 pr-4 font-normal text-abu">Tinggi tempat duduk</th>
+                                    <td class="angka py-3">790 mm</td>
+                                </tr>
+                                                            <tr class="border-b border-garis align-top">
+                                    <th scope="row" class="w-2/5 py-3 pr-4 font-normal text-abu">Berat isi</th>
+                                    <td class="angka py-3">125 kg</td>
+                                </tr>
+                                                            <tr class="border-b border-garis align-top">
+                                    <th scope="row" class="w-2/5 py-3 pr-4 font-normal text-abu">Kapasitas tangki</th>
+                                    <td class="angka py-3">5,5 L</td>
+                                </tr>
+                                                    </tbody>
+                    </table>
+                                    <table class="mt-8 w-full text-left text-sm">
+                        <caption class="border-b border-arang pb-2.5 text-left text-[13px] font-semibold">Mesin</caption>
+                        <tbody>
+                                                            <tr class="border-b border-garis align-top">
+                                    <th scope="row" class="w-2/5 py-3 pr-4 font-normal text-abu">Tipe mesin</th>
+                                    <td class="angka py-3">4-langkah, SOHC, 4 katup, VVA, berpendingin cairan</td>
+                                </tr>
+                                                            <tr class="border-b border-garis align-top">
+                                    <th scope="row" class="w-2/5 py-3 pr-4 font-normal text-abu">Kapasitas mesin</th>
+                                    <td class="angka py-3">155 cc</td>
+                                </tr>
+                                                            <tr class="border-b border-garis align-top">
+                                    <th scope="row" class="w-2/5 py-3 pr-4 font-normal text-abu">Daya maksimum</th>
+                                    <td class="angka py-3">11,3 kW / 8.000 rpm</td>
+                                </tr>
+                                                            <tr class="border-b border-garis align-top">
+                                    <th scope="row" class="w-2/5 py-3 pr-4 font-normal text-abu">Torsi maksimum</th>
+                                    <td class="angka py-3">13,9 Nm / 6.500 rpm</td>
+                                </tr>
+                                                            <tr class="border-b border-garis align-top">
+                                    <th scope="row" class="w-2/5 py-3 pr-4 font-normal text-abu">Transmisi</th>
+                                    <td class="angka py-3">Otomatis (CVT)</td>
+                                </tr>
+                                                            <tr class="border-b border-garis align-top">
+                                    <th scope="row" class="w-2/5 py-3 pr-4 font-normal text-abu">Sistem bahan bakar</th>
+                                    <td class="angka py-3">Fuel injection</td>
+                                </tr>
+                                                    </tbody>
+                    </table>
+                                    <table class="mt-8 w-full text-left text-sm">
+                        <caption class="border-b border-arang pb-2.5 text-left text-[13px] font-semibold">Rangka dan kaki-kaki</caption>
+                        <tbody>
+                                                            <tr class="border-b border-garis align-top">
+                                    <th scope="row" class="w-2/5 py-3 pr-4 font-normal text-abu">Suspensi depan</th>
+                                    <td class="angka py-3">Teleskopik</td>
+                                </tr>
+                                                            <tr class="border-b border-garis align-top">
+                                    <th scope="row" class="w-2/5 py-3 pr-4 font-normal text-abu">Suspensi belakang</th>
+                                    <td class="angka py-3">Suspensi ganda</td>
+                                </tr>
+                                                            <tr class="border-b border-garis align-top">
+                                    <th scope="row" class="w-2/5 py-3 pr-4 font-normal text-abu">Rem depan</th>
+                                    <td class="angka py-3">Cakram hidrolik</td>
+                                </tr>
+                                                            <tr class="border-b border-garis align-top">
+                                    <th scope="row" class="w-2/5 py-3 pr-4 font-normal text-abu">Rem belakang</th>
+                                    <td class="angka py-3">Tromol</td>
+                                </tr>
+                                                            <tr class="border-b border-garis align-top">
+                                    <th scope="row" class="w-2/5 py-3 pr-4 font-normal text-abu">Ban depan</th>
+                                    <td class="angka py-3">110/80-14</td>
+                                </tr>
+                                                            <tr class="border-b border-garis align-top">
+                                    <th scope="row" class="w-2/5 py-3 pr-4 font-normal text-abu">Ban belakang</th>
+                                    <td class="angka py-3">140/70-14</td>
+                                </tr>
+                                                    </tbody>
+                    </table>
+                            </section>
+
+            <div class="space-y-12 lg:col-span-4">
+                                    <section class="gulir">
+                        <p class="penanda">Fitur</p>
+                        <ul class="mt-5 border-b border-garis">
+                                                            <li class="flex items-center gap-3 border-t border-garis py-3.5 text-sm">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="w-6 h-6 shrink-0 h-5 w-5 shrink-0 text-zaitun">
+                <path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.500c.700.700 1 1.500 1 2.500h6c0-1 .300-1.800 1-2.500A6 6 0 0 0 12 3z" />
+            </svg>
+                                    Lampu LED
+                                </li>
+                                                            <li class="flex items-center gap-3 border-t border-garis py-3.5 text-sm">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="w-6 h-6 shrink-0 h-5 w-5 shrink-0 text-zaitun">
+                <circle cx="8" cy="12" r="4" /><path d="M12 12h9M18 12v3M21 12v2" />
+            </svg>
+                                    Smart Key System
+                                </li>
+                                                            <li class="flex items-center gap-3 border-t border-garis py-3.5 text-sm">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="w-6 h-6 shrink-0 h-5 w-5 shrink-0 text-zaitun">
+                <path d="M13 2L4 14h7l-1 8 9-12h-7z" />
+            </svg>
+                                    Soket pengisi daya
+                                </li>
+                                                            <li class="flex items-center gap-3 border-t border-garis py-3.5 text-sm">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="w-6 h-6 shrink-0 h-5 w-5 shrink-0 text-zaitun">
+                <path d="M12 3s6 6.500 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z" />
+            </svg>
+                                    Stop &amp; Start System
+                                </li>
+                                                            <li class="flex items-center gap-3 border-t border-garis py-3.5 text-sm">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="w-6 h-6 shrink-0 h-5 w-5 shrink-0 text-zaitun">
+                <circle cx="12" cy="12" r="3.500" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2" />
+            </svg>
+                                    VVA
+                                </li>
+                                                            <li class="flex items-center gap-3 border-t border-garis py-3.5 text-sm">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="w-6 h-6 shrink-0 h-5 w-5 shrink-0 text-zaitun">
+                <rect x="7" y="2" width="10" height="20" rx="2" /><path d="M11 18h2" />
+            </svg>
+                                    Y-Connect
+                                </li>
+                                                    </ul>
+                    </section>
+                
+                                    <section class="gulir">
+                        <p class="penanda">Tentang motor ini</p>
+                        <p class="mt-5 whitespace-pre-line text-[15px] leading-[1.7] text-abu">Skutik sporty dengan mesin 155 VVA. Hubungi dealer Yamaha terdekat untuk ketersediaan unit dan harga on the road di kota Anda.</p>
+                    </section>
+                            </div>
+        </div>
+
+                    <section class="gulir mt-20">
+                <div class="flex flex-wrap items-end justify-between gap-6">
+                    <div class="flex flex-col gap-3.5">
+                        <p class="penanda">Maxi lainnya</p>
+                        <h2 class="judul-bagian">Mungkin Anda juga suka.</h2>
+                    </div>
+                    <a href="https://eternaledo.github.io/yamaha-cimahi/katalog/?kategori%5B0%5D=maxi" class="tombol-garis">
+                        Semua Maxi
+                        <svg aria-hidden="true" focusable="false" class="h-[18px] w-[18px]" width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="arrow-up-right">
+<path id="Vector" d="M12.7494 12.7494V5.2506H5.2506M12.7494 5.2506L5.2506 12.7494" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+</g>
+</svg>
+
+                    </a>
+                </div>
+                <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                                            <article class="group relative flex flex-col overflow-hidden rounded-lg border border-garis bg-white transition-colors duration-300 hover:border-arang/40">
+    
+    <div class="relative h-[240px] overflow-hidden bg-white p-4 sm:h-[260px]">
+        <img src="https://eternaledo.github.io/yamaha-cimahi/storage/motor/nmax-155-connected-hitam-doff.png" alt="NMAX 155 Connected" class="object-contain h-full w-full transition-transform duration-500 ease-out group-hover:scale-[1.04]" loading="lazy">
+                    <span class="absolute left-4 top-4 rounded bg-kertas px-2.5 py-1.5 text-[10px] font-medium text-abu">Unggulan</span>
+                <div class="absolute right-4 top-4 z-10">
+            <button type="button" data-bandingkan="nmax-155-connected" data-nama="NMAX 155 Connected" aria-pressed="false" title="Tambah ke perbandingan"
+            data-kelas-aktif="border-zaitun bg-zaitunmuda text-zaitun" data-kelas-pasif="border-garis bg-white/90 text-abu hover:border-arang hover:text-arang"
+            data-teks-aktif="Dibandingkan" data-teks-pasif="Bandingkan"
+            class="flex h-8 items-center gap-1.5 rounded-full border px-3 text-[11px] font-medium backdrop-blur transition-colors border-garis bg-white/90 text-abu hover:border-arang hover:text-arang">
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <g data-ikon-aktif hidden><path d="M5 12l4 4 10-10" /></g><g data-ikon-pasif><path d="M12 5v14M5 12h14" /></g>
+            </svg>
+            <span data-teks>Bandingkan</span>
+        </button>
+            </div>
+    </div>
+
+    <div class="flex flex-1 flex-col gap-4 border-t border-garis p-6">
+        <div class="flex flex-col gap-[5px]">
+            <p class="text-xs text-redup">Yamaha</p>
+            <h3 class="text-2xl font-semibold leading-tight">
+                <a href="https://eternaledo.github.io/yamaha-cimahi/motor/nmax-155-connected/" class="after:absolute after:inset-0 focus-visible:outline-none">NMAX 155 Connected</a>
+            </h3>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+                            <span class="rounded bg-kertas px-2 py-1 text-[11px] font-medium text-abu">Matic</span>
+                        <span class="angka text-xs text-redup">155 cc · Maxi</span>
+        </div>
+
+        <div class="mt-auto flex items-end justify-between gap-3 border-t border-garis pt-4">
+            <div class="flex flex-col gap-1">
+                <p class="text-[10px] text-redup">Mulai dari</p>
+                <p class="angka text-xl font-semibold">Rp29.500.000</p>
+            </div>
+            <div class="flex items-center">
+                <span class="geser-ikon grid h-9 w-9 place-items-center rounded-full border border-garis transition-colors duration-300 group-hover:border-arang group-hover:bg-arang" aria-hidden="true">
+                    <svg aria-hidden="true" focusable="false" class="h-[18px] w-[18px] text-arang transition-colors group-hover:text-white" width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="arrow-up-right">
+<path id="Vector" d="M12.7494 12.7494V5.2506H5.2506M12.7494 5.2506L5.2506 12.7494" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+</g>
+</svg>
+
+                </span>
+            </div>
+        </div>
+    </div>
+</article>
+                                            <article class="group relative flex flex-col overflow-hidden rounded-lg border border-garis bg-white transition-colors duration-300 hover:border-arang/40">
+    
+    <div class="relative h-[240px] overflow-hidden bg-white p-4 sm:h-[260px]">
+        <img src="https://eternaledo.github.io/yamaha-cimahi/storage/motor/xmax-250-connected-hitam-doff.png" alt="XMAX 250 Connected" class="object-contain h-full w-full transition-transform duration-500 ease-out group-hover:scale-[1.04]" loading="lazy">
+                    <span class="absolute left-4 top-4 rounded bg-kertas px-2.5 py-1.5 text-[10px] font-medium text-abu">Unggulan</span>
+                <div class="absolute right-4 top-4 z-10">
+            <button type="button" data-bandingkan="xmax-250-connected" data-nama="XMAX 250 Connected" aria-pressed="false" title="Tambah ke perbandingan"
+            data-kelas-aktif="border-zaitun bg-zaitunmuda text-zaitun" data-kelas-pasif="border-garis bg-white/90 text-abu hover:border-arang hover:text-arang"
+            data-teks-aktif="Dibandingkan" data-teks-pasif="Bandingkan"
+            class="flex h-8 items-center gap-1.5 rounded-full border px-3 text-[11px] font-medium backdrop-blur transition-colors border-garis bg-white/90 text-abu hover:border-arang hover:text-arang">
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <g data-ikon-aktif hidden><path d="M5 12l4 4 10-10" /></g><g data-ikon-pasif><path d="M12 5v14M5 12h14" /></g>
+            </svg>
+            <span data-teks>Bandingkan</span>
+        </button>
+            </div>
+    </div>
+
+    <div class="flex flex-1 flex-col gap-4 border-t border-garis p-6">
+        <div class="flex flex-col gap-[5px]">
+            <p class="text-xs text-redup">Yamaha</p>
+            <h3 class="text-2xl font-semibold leading-tight">
+                <a href="https://eternaledo.github.io/yamaha-cimahi/motor/xmax-250-connected/" class="after:absolute after:inset-0 focus-visible:outline-none">XMAX 250 Connected</a>
+            </h3>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+                            <span class="rounded bg-kertas px-2 py-1 text-[11px] font-medium text-abu">Matic</span>
+                        <span class="angka text-xs text-redup">250 cc · Maxi</span>
+        </div>
+
+        <div class="mt-auto flex items-end justify-between gap-3 border-t border-garis pt-4">
+            <div class="flex flex-col gap-1">
+                <p class="text-[10px] text-redup">Mulai dari</p>
+                <p class="angka text-xl font-semibold">Rp75.250.000</p>
+            </div>
+            <div class="flex items-center">
+                <span class="geser-ikon grid h-9 w-9 place-items-center rounded-full border border-garis transition-colors duration-300 group-hover:border-arang group-hover:bg-arang" aria-hidden="true">
+                    <svg aria-hidden="true" focusable="false" class="h-[18px] w-[18px] text-arang transition-colors group-hover:text-white" width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="arrow-up-right">
+<path id="Vector" d="M12.7494 12.7494V5.2506H5.2506M12.7494 5.2506L5.2506 12.7494" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+</g>
+</svg>
+
+                </span>
+            </div>
+        </div>
+    </div>
+</article>
+                                    </div>
+            </section>
+            </div>
+
+    <script>
+        const fotoUtama = document.getElementById('foto-utama');
+        const siluet = document.getElementById('siluet');
+        const thumbs = document.querySelectorAll('.thumb');
+
+        const tandaiThumb = (aktif) => thumbs.forEach((t) => {
+            t.classList.toggle('border-arang', t === aktif);
+            t.classList.toggle('border-garis', t !== aktif);
+        });
+
+        thumbs.forEach((thumb) => thumb.addEventListener('click', () => {
+            fotoUtama.src = thumb.dataset.foto;
+            tandaiThumb(thumb);
+        }));
+
+        document.querySelectorAll('.warna').forEach((tombol) => tombol.addEventListener('click', () => {
+            document.querySelectorAll('.warna').forEach((t) => t.setAttribute('aria-checked', t === tombol));
+            document.getElementById('nama-warna').textContent = tombol.dataset.nama;
+
+            if (siluet) {
+                siluet.style.setProperty('--warna', tombol.dataset.hex);
+            } else if (fotoUtama) {
+                // Warna tanpa foto sendiri kembali ke foto utama
+                fotoUtama.src = tombol.dataset.gambar || fotoUtama.dataset.awal;
+                tandaiThumb(null);
+            }
+        }));
+    </script>
+    </main>
+
+    <footer class="mt-24 bg-arang text-perak">
+        <div class="wadah pt-14 pb-7">
+            <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-[435px_1fr_1fr_252px] lg:gap-16">
+                <div class="flex flex-col gap-6">
+                    <a href="https://eternaledo.github.io/yamaha-cimahi/" class="flex items-center gap-2.5 text-white">
+                        <img src="https://eternaledo.github.io/yamaha-cimahi/images/situs/logo-yamaha-putih.png" alt="" width="36" height="36" class="h-9 w-9">
+                        <span class="text-[22px] font-bold leading-none tracking-[-0.01em]">YAMAHA CIMAHI</span>
+                    </a>
+                    <p class="max-w-[310px] text-[13px] leading-[1.75]">Pilihan motor Yamaha untuk setiap perjalanan. Pengalaman membeli yang lebih personal di Cimahi.</p>
+                </div>
+
+                <div class="flex flex-col gap-3.5 text-xs">
+                    <p class="text-[13px] font-semibold text-white">Jelajahi</p>
+                    <a href="https://eternaledo.github.io/yamaha-cimahi/katalog/" class="hover:text-white">Katalog motor</a>
+                                            <a href="https://eternaledo.github.io/yamaha-cimahi/katalog/?kategori%5B0%5D=maxi" class="hover:text-white">Maxi</a>
+                                            <a href="https://eternaledo.github.io/yamaha-cimahi/katalog/?kategori%5B0%5D=classy" class="hover:text-white">Classy</a>
+                                            <a href="https://eternaledo.github.io/yamaha-cimahi/katalog/?kategori%5B0%5D=matic" class="hover:text-white">Matic</a>
+                                            <a href="https://eternaledo.github.io/yamaha-cimahi/katalog/?kategori%5B0%5D=off-road" class="hover:text-white">Off Road</a>
+                                            <a href="https://eternaledo.github.io/yamaha-cimahi/katalog/?kategori%5B0%5D=sport" class="hover:text-white">Sport</a>
+                                            <a href="https://eternaledo.github.io/yamaha-cimahi/katalog/?kategori%5B0%5D=moped" class="hover:text-white">Moped</a>
+                                        <a href="https://eternaledo.github.io/yamaha-cimahi/bandingkan/" class="hover:text-white">Bandingkan motor</a>
+                </div>
+
+                <div class="flex flex-col gap-3.5 text-xs">
+                    <p class="text-[13px] font-semibold text-white">Layanan</p>
+                    <a href="https://eternaledo.github.io/yamaha-cimahi/dealer/" class="hover:text-white">Dealer kami</a>
+                    <a href="https://eternaledo.github.io/yamaha-cimahi/artikel/" class="hover:text-white">Artikel</a>
+                    <a href="https://eternaledo.github.io/yamaha-cimahi/#faq" class="hover:text-white">Pertanyaan umum</a>
+                </div>
+
+                <div class="flex flex-col gap-3.5 text-xs">
+                    <p class="text-[13px] font-semibold text-white">Terhubung dengan kami</p>
+                                            <a href="tel:081200000000" class="angka hover:text-white">081200000000</a>
+                                                                <a href="mailto:halo@yamahacimahi.example" class="hover:text-white">halo@yamahacimahi.example</a>
+                                                                <a href="https://wa.me/6281200000000" target="_blank" rel="noopener" class="hover:text-white">Chat WhatsApp</a>
+                                                                            </div>
+            </div>
+
+            <div class="mt-12 flex flex-col gap-3 border-t border-garisgelap pt-6 text-[11px] sm:flex-row sm:justify-between">
+                <p>&copy; 2026 Yamaha Cimahi. Seluruh hak cipta dilindungi.</p>
+                <p>Proyek portofolio. Harga, dealer, dan kontak hanya contoh; tidak berafiliasi dengan Yamaha.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+            <a href="https://wa.me/6281200000000" target="_blank" rel="noopener" data-tombol-whatsapp aria-label="Chat WhatsApp"
+            class="fixed bottom-5 right-5 z-20 grid h-14 w-14 place-items-center rounded-full bg-[#1f9d55] shadow-[0_12px_32px_-12px_rgba(17,39,105,0.5)] transition-transform hover:scale-105 motion-reduce:transition-none">
+            <img src="https://eternaledo.github.io/yamaha-cimahi/images/ikon/message-circle-terang.svg" alt="" width="26" height="26" class="h-[26px] w-[26px]">
+        </a>
+    </body>
+</html>
